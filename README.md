@@ -27,20 +27,6 @@
 ### Windows (One-Click)
 Double-click **`Start Brand Wars.bat`** in the project folder to automatically check/install dependencies and launch the app in your browser.
 
-### Manual Start (PowerShell / Terminal)
-```powershell
-cd C:\Users\bhaga\.gemini\antigravity\scratch\brand_wars_india
-python -m pip install -r requirements.txt
-streamlit run app.py
-```
-
-### Run Automated Tests
-```powershell
-pytest -v
-```
-
----
-
 ## 👟 Brand Archetypes
 
 <p align="center">
