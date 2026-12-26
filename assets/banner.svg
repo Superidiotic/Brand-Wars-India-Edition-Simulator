@@ -1,0 +1,21 @@
+<svg viewBox="0 0 960 240" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="240" fill="#171A1D"/>
+  <rect x="0" y="0" width="960" height="4" fill="#B89B65"/>
+  <rect x="0" y="236" width="960" height="4" fill="#B89B65"/>
+  <!-- Subtle editorial grid -->
+  <line x1="60" y1="0" x2="60" y2="240" stroke="#22272B" stroke-width="1"/>
+  <line x1="900" y1="0" x2="900" y2="240" stroke="#22272B" stroke-width="1"/>
+  <line x1="60" y1="186" x2="900" y2="186" stroke="#41474A" stroke-width="1"/>
+  <!-- Accent geometric chart motif on right -->
+  <polyline points="660,154 715,128 765,136 820,88 875,64" fill="none" stroke="#B4D66B" stroke-width="2.2"/>
+  <polyline points="660,142 715,148 765,112 820,118 875,92" fill="none" stroke="#9B4454" stroke-width="2.2"/>
+  <polyline points="660,162 715,140 765,146 820,126 875,108" fill="none" stroke="#F07832" stroke-width="2.2"/>
+  <circle cx="875" cy="64" r="4" fill="#B4D66B"/>
+  <circle cx="875" cy="92" r="4" fill="#9B4454"/>
+  <circle cx="875" cy="108" r="4" fill="#F07832"/>
+  <!-- Copy -->
+  <text x="64" y="54" fill="#B89B65" font-family="monospace" font-size="11" letter-spacing="2.2">COMPETITIVE BRAND STRATEGY SIMULATOR · EDUCATIONAL MODEL</text>
+  <text x="64" y="108" fill="#F4F0E8" font-family="Georgia, serif" font-size="46" letter-spacing="0.5">Brand Wars: India Edition</text>
+  <text x="64" y="142" fill="#8E9691" font-family="Georgia, serif" font-style="italic" font-size="18">You don't manage a brand in isolation.</text>
+  <text x="64" y="212" fill="#8E9691" font-family="monospace" font-size="10.5" letter-spacing="1.4">CAMPUS ACTIVEWEAR   ·   REDTAPE   ·   ASIAN FOOTWEAR   ·   12 QUARTERS   ·   15 PAGES   ·   19-SHEET EXCEL</text>
+</svg>
