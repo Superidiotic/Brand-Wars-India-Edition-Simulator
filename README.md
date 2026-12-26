@@ -28,6 +28,11 @@ An interactive 12-quarter competitive brand management simulator featuring three
 
 ## Run Locally
 
+### Quick Start (Windows)
+Double-click **`Start Brand Wars.bat`** in the project folder to automatically check/install dependencies and launch the app in your browser.
+
+### Manual Start (PowerShell / Terminal)
+
 ```powershell
 cd C:\Users\bhaga\.gemini\antigravity\scratch\brand_wars_india
 python -m pip install -r requirements.txt
